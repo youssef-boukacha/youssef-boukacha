@@ -41,7 +41,7 @@ Plant nursery inventory management application.
 - Inventory management
 - CRUD operations
 - Search, filtering and sorting
-- Database development with SQL
+
 
 🔗 [View FloraDesk](https://github.com/youssef-boukacha/FloraDesk-Gestion-de-P-pini-re-M-t-o-Agricole)
 
